@@ -1,6 +1,16 @@
-📘 Design and Analysis of Algorithms (DAA)
+# 📘 Design and Analysis of Algorithms (DAA) Practicals
 
 > A comprehensive collection of C++ implementations for the **Design and Analysis of Algorithms** course — covering sorting, searching, dynamic programming, graph traversal, and greedy algorithms.
+
+---
+
+### 👨‍💻 Student Details
+
+| Field | Details |
+|---|---|
+| **Name** | Ch. Dhanush |
+| **Roll No** | 92400118913 |
+| **Class** | 5EN3 |
 
 ---
 
@@ -24,7 +34,7 @@
 ## 📂 Repository Structure
 
 ```text
-DAA/
+DAA practicals/
 │
 ├── 📁 Practical 1/
 │   ├── Bubble_Sort.cpp
